@@ -10,7 +10,7 @@ const ibm_plex_serif = IBM_Plex_Sans({
 })
 export const metadata: Metadata = {
   title: 'Dost Muhammad',
-  description: 'A Next.js Full Stack Banking App by JavaScript Mastery',
+  description: 'A Next.js Full Stack Banking App Dost Muhammad',
   icons: {
     icon: '/icons/logo.svg',
   },
